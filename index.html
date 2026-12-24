@@ -45,7 +45,7 @@
 <header>
   <div class="inner">
     <h1>Farewise Bus &mdash; プライバシーポリシー / Privacy Policy</h1>
-    <div class="sub">最終更新 / Last updated: 2026-11-22</div>
+    <div class="sub">最終更新 / Last updated: 2026-12-24</div>
   </div>
 </header>
 
@@ -78,13 +78,13 @@ Farewise Bus（以下「本アプリ」）は、G-Works が提供する Windows 
 <h3>2. 端末内に保存されるもの</h3>
 <p>本アプリが端末内に書き込むのは、次のものだけです。いずれも利用者の端末から外へ出ません。</p>
 <ul>
-  <li><strong>保存した見積</strong>（見積名、得意先名、備考、行程の時刻・距離、車種、提示額・手数料率・実費などの計算条件）と、テンプレート。
+  <li><strong>保存した見積</strong>（見積名、得意先名、備考、運行日、見積の状態、見積書の有効期限、行程の時刻・距離、車種、提示額・手数料率・実費などの計算条件）と、テンプレート。
       <code>%LOCALAPPDATA%\FareWiseBus\quotes.db</code> に保存します。得意先名などは利用者が入力したものだけです。</li>
   <li><strong>得意先マスター</strong>（得意先名、敬称、手数料率、見積書の備考、社内用のメモ）。利用者が登録したものだけを同じ <code>quotes.db</code> に保存します。</li>
   <li><strong>設定</strong>（運賃料金適用方の割増率・料率・キャンセル料・消費税の扱い、既定の運輸局・車種、選んだ運賃表、見積書に載せる自社の情報）。
       同じ <code>quotes.db</code> に保存します。</li>
   <li><strong>運賃計算書・見積書</strong>（印刷用の HTML）。<code>%LOCALAPPDATA%\FareWiseBus\reports\</code> に作り、利用者のブラウザーで開きます。見積書の PDF は、Windows に入っている Microsoft Edge を端末内で動かして作り、利用者が選んだ場所に保存します。</li>
-  <li><strong>バックアップ</strong>。［データをバックアップ］を選んだときだけ、上のデータを利用者が選んだ場所に 1 つのファイルとして保存します。［バックアップから戻す］の前には、それまでのデータを <code>%LOCALAPPDATA%\FareWiseBus\backups\</code> に自動で残します。</li>
+  <li><strong>バックアップ</strong>。［データをバックアップ］を選んだときだけ、上のデータを利用者が選んだ場所に 1 つのファイルとして保存します。［バックアップから戻す］の前と、［保存した見積を一括で再計算］の結果を反映する前には、それまでのデータを <code>%LOCALAPPDATA%\FareWiseBus\backups\</code> に自動で残します。</li>
   <li><strong>利用者が追加した自社届出運賃</strong>（JSON）。<code>%LOCALAPPDATA%\FareWiseBus\tariff\</code> に、利用者が取り込んだもの・ひな形から作ったものを置いて読み込みます。</li>
   <li><strong>利用者が保存を指示したファイル</strong>（内訳・見積一覧の CSV）。保存先は利用者が選びます。</li>
   <li><strong>クリップボード</strong>。バージョン情報の［情報をコピー］を押したときだけ、
@@ -182,7 +182,7 @@ an external server.
 <h3>2. What is stored on your device</h3>
 <p>The App writes only the following, and none of it leaves your device.</p>
 <ul>
-  <li><strong>Saved quotes</strong> (quote title, customer name, notes, daily times and distances, vehicle class,
+  <li><strong>Saved quotes</strong> (quote title, customer name, notes, trip date, quote status, estimate expiry date, daily times and distances, vehicle class,
       offer amount, commission rate, expenses and other calculation conditions) and templates, at
       <code>%LOCALAPPDATA%\FareWiseBus\quotes.db</code>. Customer names are only what you type in.</li>
   <li><strong>Customer list</strong> (customer names, honorifics, commission rates, estimate notes and internal memos you register), in the same <code>quotes.db</code>.</li>
@@ -190,8 +190,8 @@ an external server.
       selected tariff, and your company details for estimates), in the same <code>quotes.db</code>.</li>
   <li><strong>Rate statements and estimates</strong> (printable HTML), created in <code>%LOCALAPPDATA%\FareWiseBus\reports\</code>
       and opened in your browser. Estimate PDFs are made locally with the Microsoft Edge installed in Windows and saved where you choose.</li>
-  <li><strong>Backups</strong>, only when you choose Back up data (one file, saved where you choose). Before Restore from backup,
-      the current data is kept automatically in <code>%LOCALAPPDATA%\FareWiseBus\backups\</code>.</li>
+  <li><strong>Backups</strong>, only when you choose Back up data (one file, saved where you choose). Before Restore from backup, and before a bulk
+      recalculation is applied to saved quotes, the current data is kept automatically in <code>%LOCALAPPDATA%\FareWiseBus\backups\</code>.</li>
   <li><strong>Your own filed fare tables you add</strong> (JSON files imported into or created in <code>%LOCALAPPDATA%\FareWiseBus\tariff\</code>).</li>
   <li><strong>Files you ask it to save</strong> (breakdowns and quote lists as CSV). You choose where they go.</li>
   <li><strong>The clipboard</strong>, only when you press Copy information in the About box
